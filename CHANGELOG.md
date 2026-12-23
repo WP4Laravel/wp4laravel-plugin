@@ -1,5 +1,9 @@
 # Changelog
 
+## Unreleased
+
+Fix uploads failing when the directory of the current month does not exist yet. The upload path no longer contains `../`, because WordPress does not create directories in such a path.
+
 ## 0.4.2
 
 Fix bug in template select box.
